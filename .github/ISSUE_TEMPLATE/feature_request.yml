@@ -1,0 +1,43 @@
+name: Feature Request
+description: Suggest a new feature, protocol improvement, or workflow enhancement for ServerPulse
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make **ServerPulse** better for your workflow? Tell us about it below!
+
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Target platforms
+      description: Which platforms would benefit from this feature?
+      options:
+        - label: Desktop (macOS / Windows / Linux)
+        - label: Android Companion
+        - label: LAN Web PWA (:8787)
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow friction or missing capability are you running into?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How would you like ServerPulse to handle this?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Add screenshots, config snippets, or examples from tools you've used before.
+    validations:
+      required: false

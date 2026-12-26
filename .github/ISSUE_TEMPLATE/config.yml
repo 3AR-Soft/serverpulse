@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: ServerPulse Website & Documentation
+    url: https://3ar-soft.com/server-pulse/
+    about: Product overview, feature guides, and comparison docs
+  - name: Downloads & Installers
+    url: https://3ar-soft.com/server-pulse/#platforms
+    about: Direct downloads for macOS, Windows, Linux, and Android
+  - name: Licensing & Private Support
+    url: mailto:support@3ar-soft.com
+    about: Email support@3ar-soft.com for license inquiries, billing, or private security reports
